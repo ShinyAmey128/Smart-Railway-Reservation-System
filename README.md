@@ -1,4 +1,12 @@
 read me file 
+Student Information
+Student Name: Amey Sonkhaskar
+Registration Number: 24BAI10256
+Program: B.Tech Computer Science and Engineering
+Specialization: artificial intelligence and machine learning
+University: VIT Bhopal University
+Course: JAVA
+
 ***** Project Overview *****
 
 A Smart Railway Reservation System (SRRS), which is designed to work in a manner similar to a real-world railway ticket booking system.
