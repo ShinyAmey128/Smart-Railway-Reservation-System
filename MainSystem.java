@@ -1,6 +1,6 @@
 import java.io.*;
 import java.util.*;
-// Final Capstone Version 1.0 - Ready for grading
+// Final vityarthi project for java
 // 1. Waitlist Passenger Class (Used for Priority Queue)
 // Implements Comparable so older citizens automatically move to the front.
 class WaitlistPassenger implements Comparable<WaitlistPassenger> {
